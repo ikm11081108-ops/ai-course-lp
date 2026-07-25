@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>40代からのChatGPT初心者講座</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="hero" id="hero">
+    <div class="hero-inner">
+
+        <!-- 左カラム：テキスト -->
+        <div class="hero-text">
+            <p class="hero-badge">40代女性のための初心者講座</p>
+
+            <h1 class="hero-title">
+                40代からでも大丈夫。<br>
+                <span class="hero-title-accent">ChatGPT</span>で毎日を<br>
+                もっとラクに
+            </h1>
+
+            <p class="hero-lead">
+                パソコンが苦手でも安心。仕事や日常で使えるChatGPTの基本を、やさしく学べるオンライン講座です。
+            </p>
+
+            <ul class="hero-features">
+                <li><span class="icon" aria-hidden="true">&#10003;</span>初心者向け</li>
+                <li><span class="icon" aria-hidden="true">&#10003;</span>オンライン完結</li>
+                <li><span class="icon" aria-hidden="true">&#10003;</span>質問サポートあり</li>
+            </ul>
+
+            <a href="#apply" class="cta-button" id="ctaButton">無料体験に申し込む</a>
+        </div>
+
+        <!-- 右カラム：イラスト -->
+        <div class="hero-visual">
+            <svg viewBox="0 0 400 400" class="hero-illustration" role="img" aria-label="ノートパソコンとチャット画面のイラスト">
+                <circle cx="200" cy="200" r="170" fill="#FBF3E7"/>
+                <circle cx="70" cy="80" r="14" fill="#CDEBF4"/>
+                <circle cx="335" cy="300" r="10" fill="#CDEBF4"/>
+
+                <!-- ノートパソコン -->
+                <rect x="90" y="270" width="220" height="16" rx="8" fill="#8FD0E8"/>
+                <rect x="110" y="150" width="180" height="120" rx="12" fill="#FFFFFF" stroke="#8FD0E8" stroke-width="4"/>
+                <rect x="128" y="168" width="144" height="12" rx="6" fill="#DCEFF7"/>
+                <rect x="128" y="190" width="100" height="12" rx="6" fill="#DCEFF7"/>
+                <rect x="128" y="212" width="120" height="12" rx="6" fill="#DCEFF7"/>
+
+                <!-- 吹き出し（入力中アニメーション） -->
+                <g>
+                    <rect x="240" y="70" width="110" height="70" rx="20" fill="#FFFFFF" stroke="#8FD0E8" stroke-width="4"/>
+                    <polygon points="258,138 258,158 286,138" fill="#FFFFFF" stroke="#8FD0E8" stroke-width="4" stroke-linejoin="round"/>
+                    <circle class="dot dot1" cx="270" cy="105" r="6" fill="#4FA8D8"/>
+                    <circle class="dot dot2" cx="295" cy="105" r="6" fill="#4FA8D8"/>
+                    <circle class="dot dot3" cx="320" cy="105" r="6" fill="#4FA8D8"/>
+                </g>
+
+                <!-- 装飾のきらめき -->
+                <path d="M60 250 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 z" fill="#F3B77A" opacity="0.85"/>
+                <path d="M345 190 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z" fill="#F3B77A" opacity="0.85"/>
+            </svg>
+        </div>
+
+    </div>
+</header>
+
+<!-- お悩みセクション -->
+<section class="worries" id="worries">
+    <div class="worries-inner">
+        <h2 class="worries-title reveal">こんなお悩みはありませんか？</h2>
+        <p class="worries-sub reveal">ひとつでも当てはまった方へ</p>
+
+        <div class="worries-cards">
+            <div class="worry-card reveal">
+                <div class="worry-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <text x="24" y="33" text-anchor="middle" font-size="24" font-weight="700" fill="#4FA8D8">?</text>
+                    </svg>
+                </div>
+                <p class="worry-text">ChatGPTに興味はあるけれど、何から始めればよいか分からない</p>
+            </div>
+
+            <div class="worry-card reveal">
+                <div class="worry-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <rect x="12" y="15" width="24" height="16" rx="3" fill="none" stroke="#4FA8D8" stroke-width="3"/>
+                        <rect x="9" y="33" width="30" height="4" rx="2" fill="#4FA8D8"/>
+                        <line x1="24" y1="20" x2="24" y2="24" stroke="#4FA8D8" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="24" cy="27" r="1.6" fill="#4FA8D8"/>
+                    </svg>
+                </div>
+                <p class="worry-text">パソコンや新しいツールが苦手で、自分に使えるか不安</p>
+            </div>
+
+            <div class="worry-card reveal">
+                <div class="worry-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <path d="M24 12c-6 0-10 4.5-10 10 0 4 2 6.5 4 8.5.8.8 1 1.5 1 2.5v1h10v-1c0-1 .2-1.7 1-2.5 2-2 4-4.5 4-8.5 0-5.5-4-10-10-10z" fill="none" stroke="#4FA8D8" stroke-width="3" stroke-linejoin="round"/>
+                        <line x1="20" y1="38" x2="28" y2="38" stroke="#4FA8D8" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <p class="worry-text">仕事や家事に活かしたいけれど、具体的な使い方が分からない</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 未来が変わるセクション -->
+<section class="change" id="change">
+    <div class="change-inner">
+        <h2 class="change-title reveal">ChatGPTを学ぶと、毎日がこんなに変わります</h2>
+
+        <div class="change-cards">
+            <div class="change-card change-before reveal">
+                <h3 class="change-card-title">受講前</h3>
+                <ul class="change-list">
+                    <li><span class="icon" aria-hidden="true">&#10005;</span>AIは難しそう</li>
+                    <li><span class="icon" aria-hidden="true">&#10005;</span>仕事に時間がかかる</li>
+                    <li><span class="icon" aria-hidden="true">&#10005;</span>何から始めればいいか分からない</li>
+                </ul>
+            </div>
+
+            <div class="change-arrow reveal" aria-hidden="true">
+                <span class="arrow-icon">&#8594;</span>
+            </div>
+
+            <div class="change-card change-after reveal">
+                <h3 class="change-card-title">受講後</h3>
+                <ul class="change-list">
+                    <li><span class="icon" aria-hidden="true">&#10003;</span>仕事が効率化できる</li>
+                    <li><span class="icon" aria-hidden="true">&#10003;</span>ChatGPTを自信を持って使える</li>
+                    <li><span class="icon" aria-hidden="true">&#10003;</span>時間に余裕が生まれる</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- この講座で学べることセクション -->
+<section class="curriculum" id="curriculum">
+    <div class="curriculum-inner">
+        <h2 class="curriculum-title reveal">この講座で学べること</h2>
+        <p class="curriculum-sub reveal">初心者でもすぐに実践できる内容を、やさしく丁寧に学べます。</p>
+
+        <div class="curriculum-cards">
+            <div class="curriculum-card reveal">
+                <div class="curriculum-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <rect x="10" y="14" width="28" height="18" rx="8" fill="#FFFFFF" stroke="#4FA8D8" stroke-width="3"/>
+                        <polygon points="16,32 16,38 24,32" fill="#FFFFFF" stroke="#4FA8D8" stroke-width="3" stroke-linejoin="round"/>
+                        <line x1="16" y1="20" x2="32" y2="20" stroke="#4FA8D8" stroke-width="3" stroke-linecap="round"/>
+                        <line x1="16" y1="26" x2="26" y2="26" stroke="#4FA8D8" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3 class="curriculum-card-title">ChatGPTの基本的な使い方</h3>
+                <p class="curriculum-card-text">はじめてでも安心。ChatGPTの基本操作から学べます。</p>
+            </div>
+
+            <div class="curriculum-card reveal">
+                <div class="curriculum-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <rect x="10" y="14" width="28" height="20" rx="4" fill="#FFFFFF" stroke="#4FA8D8" stroke-width="3"/>
+                        <polyline points="10,16 24,28 38,16" fill="none" stroke="#4FA8D8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3 class="curriculum-card-title">メール・文章作成</h3>
+                <p class="curriculum-card-text">仕事や日常で使える文章を短時間で作れるようになります。</p>
+            </div>
+
+            <div class="curriculum-card reveal">
+                <div class="curriculum-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <rect x="10" y="16" width="28" height="20" rx="5" fill="#FFFFFF" stroke="#4FA8D8" stroke-width="3"/>
+                        <rect x="18" y="10" width="12" height="6" rx="2" fill="#FFFFFF" stroke="#4FA8D8" stroke-width="3"/>
+                        <circle cx="24" cy="26" r="6" fill="none" stroke="#4FA8D8" stroke-width="3"/>
+                    </svg>
+                </div>
+                <h3 class="curriculum-card-title">SNS投稿・Instagram活用</h3>
+                <p class="curriculum-card-text">投稿文やアイデア作りをAIがサポートします。</p>
+            </div>
+
+            <div class="curriculum-card reveal">
+                <div class="curriculum-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <line x1="14" y1="34" x2="14" y2="22" stroke="#4FA8D8" stroke-width="5" stroke-linecap="round"/>
+                        <line x1="24" y1="34" x2="24" y2="14" stroke="#4FA8D8" stroke-width="5" stroke-linecap="round"/>
+                        <line x1="34" y1="34" x2="34" y2="26" stroke="#4FA8D8" stroke-width="5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3 class="curriculum-card-title">仕事の効率化</h3>
+                <p class="curriculum-card-text">資料作成、アイデア出し、要約など毎日の仕事を効率化できます。</p>
+            </div>
+
+            <div class="curriculum-card reveal">
+                <div class="curriculum-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <polyline points="12,24 24,13 36,24" fill="none" stroke="#4FA8D8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="16" y="24" width="16" height="12" fill="#FFFFFF" stroke="#4FA8D8" stroke-width="3"/>
+                        <line x1="24" y1="30" x2="24" y2="36" stroke="#4FA8D8" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3 class="curriculum-card-title">日常生活での活用</h3>
+                <p class="curriculum-card-text">献立、旅行計画、調べものなど生活にも役立ちます。</p>
+            </div>
+
+            <div class="curriculum-card reveal">
+                <div class="curriculum-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <circle cx="24" cy="24" r="12" fill="none" stroke="#4FA8D8" stroke-width="3"/>
+                        <circle cx="19" cy="21" r="1.8" fill="#4FA8D8"/>
+                        <circle cx="29" cy="21" r="1.8" fill="#4FA8D8"/>
+                        <path d="M18 28 Q24 33 30 28" fill="none" stroke="#4FA8D8" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3 class="curriculum-card-title">AIを使いこなす考え方</h3>
+                <p class="curriculum-card-text">AIを怖がらず、自分の味方として使えるようになります。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 受講者の声セクション -->
+<section class="testimonials" id="testimonials">
+    <div class="testimonials-inner">
+        <h2 class="testimonials-title reveal">受講者の声</h2>
+        <p class="testimonials-sub reveal">初心者の方から嬉しい感想をいただいています。</p>
+
+        <div class="testimonials-cards">
+            <div class="testimonial-card reveal">
+                <div class="testimonial-avatar" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <circle cx="24" cy="19" r="8" fill="#4FA8D8"/>
+                        <path d="M8 40c0-8.8 7.2-14 16-14s16 5.2 16 14" fill="#4FA8D8"/>
+                    </svg>
+                </div>
+                <p class="testimonial-stars" aria-label="評価5段階中5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                <p class="testimonial-text">「AIは難しいと思っていましたが、とても分かりやすく安心して学べました。」</p>
+                <p class="testimonial-profile">40代 女性 会社員</p>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="testimonial-avatar" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <circle cx="24" cy="19" r="8" fill="#4FA8D8"/>
+                        <path d="M8 40c0-8.8 7.2-14 16-14s16 5.2 16 14" fill="#4FA8D8"/>
+                    </svg>
+                </div>
+                <p class="testimonial-stars" aria-label="評価5段階中5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                <p class="testimonial-text">「仕事でメール作成がとても楽になりました。もっと早く知りたかったです。」</p>
+                <p class="testimonial-profile">50代 女性 パート</p>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="testimonial-avatar" aria-hidden="true">
+                    <svg viewBox="0 0 48 48">
+                        <circle cx="24" cy="24" r="24" fill="#CDEBF4"/>
+                        <circle cx="24" cy="19" r="8" fill="#4FA8D8"/>
+                        <path d="M8 40c0-8.8 7.2-14 16-14s16 5.2 16 14" fill="#4FA8D8"/>
+                    </svg>
+                </div>
+                <p class="testimonial-stars" aria-label="評価5段階中5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                <p class="testimonial-text">「ChatGPTを毎日の仕事に活かせるようになり、自信がつきました。」</p>
+                <p class="testimonial-profile">40代 女性 自営業</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 料金プランセクション -->
+<section class="pricing" id="pricing">
+    <div class="pricing-inner">
+        <h2 class="pricing-title reveal">まずは無料体験から</h2>
+
+        <div class="pricing-cards">
+            <!-- 無料体験プラン（目立たせる） -->
+            <div class="pricing-card pricing-featured reveal">
+                <p class="pricing-badge">おすすめ</p>
+                <h3 class="pricing-name">無料体験</h3>
+                <p class="pricing-price">0<span class="pricing-price-unit">円</span></p>
+
+                <ul class="pricing-list">
+                    <li><span class="icon" aria-hidden="true">&#10003;</span>60分オンライン</li>
+                    <li><span class="icon" aria-hidden="true">&#10003;</span>初心者向け</li>
+                    <li><span class="icon" aria-hidden="true">&#10003;</span>質問OK</li>
+                </ul>
+
+                <a href="#apply" class="cta-button pricing-cta">無料体験を申し込む</a>
+            </div>
+
+            <!-- スタンダード講座プラン -->
+            <div class="pricing-card reveal">
+                <h3 class="pricing-name">スタンダード講座</h3>
+                <p class="pricing-price">29,800<span class="pricing-price-unit">円</span></p>
+
+                <ul class="pricing-list">
+                    <li><span class="icon" aria-hidden="true">&#10003;</span>全6回</li>
+                    <li><span class="icon" aria-hidden="true">&#10003;</span>録画視聴あり</li>
+                    <li><span class="icon" aria-hidden="true">&#10003;</span>質問サポート</li>
+                </ul>
+
+                <a href="#faq" class="cta-outline-button pricing-cta">詳しく見る</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- よくある質問セクション -->
+<section class="faq" id="faq">
+    <div class="faq-inner">
+        <h2 class="faq-title reveal">よくある質問</h2>
+
+        <div class="faq-list">
+            <!-- FAQ項目はJavaScriptでクリック開閉を制御 -->
+            <div class="faq-item reveal">
+                <button type="button" class="faq-question" aria-expanded="false">
+                    <span class="faq-q-mark" aria-hidden="true">Q</span>
+                    <span class="faq-q-text">パソコン初心者でも大丈夫？</span>
+                    <span class="faq-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <span class="faq-a-mark" aria-hidden="true">A</span>
+                        <p class="faq-answer-text">もちろんです。基本操作から丁寧にお伝えします。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <button type="button" class="faq-question" aria-expanded="false">
+                    <span class="faq-q-mark" aria-hidden="true">Q</span>
+                    <span class="faq-q-text">スマホだけでも受講できますか？</span>
+                    <span class="faq-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <span class="faq-a-mark" aria-hidden="true">A</span>
+                        <p class="faq-answer-text">はい。スマホでも受講可能です。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <button type="button" class="faq-question" aria-expanded="false">
+                    <span class="faq-q-mark" aria-hidden="true">Q</span>
+                    <span class="faq-q-text">ChatGPTの有料版は必要ですか？</span>
+                    <span class="faq-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <span class="faq-a-mark" aria-hidden="true">A</span>
+                        <p class="faq-answer-text">無料版から始められます。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <button type="button" class="faq-question" aria-expanded="false">
+                    <span class="faq-q-mark" aria-hidden="true">Q</span>
+                    <span class="faq-q-text">質問はできますか？</span>
+                    <span class="faq-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <span class="faq-a-mark" aria-hidden="true">A</span>
+                        <p class="faq-answer-text">はい。受講中もサポートします。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <button type="button" class="faq-question" aria-expanded="false">
+                    <span class="faq-q-mark" aria-hidden="true">Q</span>
+                    <span class="faq-q-text">録画はありますか？</span>
+                    <span class="faq-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <span class="faq-a-mark" aria-hidden="true">A</span>
+                        <p class="faq-answer-text">スタンダード講座では録画をご覧いただけます。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 最後のCTAセクション -->
+<section class="final-cta" id="apply">
+    <div class="final-cta-inner">
+        <h2 class="final-cta-title reveal">あなたも今日からChatGPTを始めてみませんか？</h2>
+
+        <p class="final-cta-text reveal">
+            初心者でも安心。<br>
+            まずは無料体験でAIの便利さを体験してください。
+        </p>
+
+        <a href="#pricing" class="final-cta-button reveal">無料体験に申し込む</a>
+
+        <ul class="final-cta-features reveal">
+            <li><span class="icon" aria-hidden="true">&#10003;</span>初心者歓迎</li>
+            <li><span class="icon" aria-hidden="true">&#10003;</span>オンライン完結</li>
+            <li><span class="icon" aria-hidden="true">&#10003;</span>質問サポート付き</li>
+        </ul>
+    </div>
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
